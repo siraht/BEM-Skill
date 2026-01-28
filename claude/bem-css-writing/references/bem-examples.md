@@ -44,3 +44,27 @@ CSS:
 
     .button { /* button base styles */ }
     .button--primary { /* primary variant */ }
+
+## Element Modifier vs Block Modifier
+
+Element variant (intrinsic to the element):
+
+    .person__eye--blue { /* blue eye only */ }
+
+Block state affecting an element (state driven by block):
+
+    .person--handsome .person__face { /* face changes when person is handsome */ }
+
+## Scope Boundaries (Avoid Over-scoping)
+
+Prefer separate blocks:
+
+    .room { }
+    .room__door { }
+
+    .person { }
+    .person__head { }
+
+If a person is inside a room, bridge them in markup or with a low-specificity selector:
+
+    .room .person { }

@@ -35,4 +35,6 @@ Apply BEM naming to make component styles readable, reusable, and collision-free
 - `references/bem-rules.md` for detailed rules extracted from the transcript.
 - `references/bem-checklist.md` for quick review.
 - `references/bem-examples.md` for example HTML/CSS patterns.
+- `references/bem-scope.md` for where BEM starts/stops and block boundaries.
+- `references/bem-philosophy.md` for the rationale behind low specificity and class-only styling.
 - `references/bem101transcript.md` for the full transcript source.
